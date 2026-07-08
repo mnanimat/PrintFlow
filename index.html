@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <title>PrintFlow Laser - Automacao Grafica</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/app-icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar" aria-label="Navegacao principal">
+      <a class="brand" href="#" data-view="dashboard" aria-label="Abrir painel">
+        <img src="assets/app-icon-192.png" alt="">
+        <span>
+          <strong>PrintFlow Laser</strong>
+          <small>grafica, vetor e corte</small>
+        </span>
+      </a>
+      <nav id="desktopNav" class="nav-list"></nav>
+      <div class="sidebar-status">
+        <span class="pulse"></span>
+        <span>Conector local pronto para manifesto</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="search-wrap">
+          <span id="searchIcon" class="search-icon" aria-hidden="true"></span>
+          <input id="globalSearch" type="search" placeholder="Buscar cliente, pedido ou arquivo" autocomplete="off">
+        </div>
+        <div class="top-actions">
+          <button class="icon-button ghost" type="button" data-action="open-connector" data-tooltip="Conector Inkscape/RDWorks" aria-label="Conector Inkscape/RDWorks">
+            <span data-icon="plug"></span>
+          </button>
+          <button class="button primary" type="button" data-action="new-order">
+            <span data-icon="plus"></span>
+            <span>Novo pedido</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="mainContent" class="content" tabindex="-1"></main>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Navegacao mobile"></nav>
+    <div id="modalRoot"></div>
+    <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  </div>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

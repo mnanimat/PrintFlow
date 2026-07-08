@@ -1,0 +1,21 @@
+PrintFlow Laser - Versao Web
+
+Esta pasta e a versao web responsiva para computador e celular.
+
+Como usar:
+1. Para teste local, abra index.html no navegador.
+2. Para uso real em computador e celular, envie todos os arquivos desta pasta para uma hospedagem web.
+3. A PWA funciona melhor em HTTPS ou localhost.
+4. No celular, abra o endereco publicado e use a opcao do navegador "Adicionar a tela inicial" ou "Instalar app".
+
+Arquivos principais:
+- index.html
+- styles.css
+- app.js
+- manifest.webmanifest
+- service-worker.js
+- assets/
+- bridge/
+
+Observacao:
+Navegadores web nao executam diretamente Inkscape ou RDWorks por seguranca. O app exporta manifesto JSON para ser consumido pelo bridge local no Windows.
